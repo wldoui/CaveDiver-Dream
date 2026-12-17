@@ -1,0 +1,7 @@
+VertexlitGeneric
+{
+	$basetexture "wyldi_map\cavediver_dream\props\chair"
+	$bumpmap "wyldi_map\cavediver_dream\props\chair_n"
+ 
+	$phong 1
+}

@@ -1,0 +1,5 @@
+VertexlitGeneric
+{
+	$basetexture "wyldi_map\cavediver_dream\props\ladder_step"
+	$surfaceprop "solidmetal"
+}

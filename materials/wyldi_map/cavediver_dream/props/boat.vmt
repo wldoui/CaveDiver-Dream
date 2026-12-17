@@ -1,0 +1,8 @@
+VertexlitGeneric
+{
+	$basetexture "wyldi_map\cavediver_dream\props\boat"
+	$bumpmap "wyldi_map\cavediver_dream\props\boat_n"
+ 
+	$phong 1
+	$rimlight 1
+}

@@ -10151,3 +10151,2457 @@ Total triangle count: 4046
 Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
 2 seconds elapsed
 
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (-26.24 -136.00 14851.50) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 440 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+NODRAW on terrain surface!
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (526038 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 727 texinfos to 242
+Reduced 43 texdatas to 42 (1443 bytes to 1386)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+1 second elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+No vis information, direct lighting only.
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+Build Patch/Sample Hash Table(s).....Done<0.0040 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (5)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1560/65535       18720/786420   ( 2.4%) 
+brushsides           15599/655350     124792/5242800  ( 2.4%) 
+planes               12436/65536      248720/1310720  (19.0%) 
+vertexes              8734/65536      104808/786432   (13.3%) 
+nodes                 3642/65536      116544/2097152  ( 5.6%) 
+texinfos               242/32768       17424/2359296  ( 0.7%) 
+texdata                 42/8192         1344/262144   ( 0.5%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples         336/0             336/0        ( 0.0%) 
+faces                 1559/65536       87304/3670016  ( 2.4%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              907/65536       50792/3670016  ( 1.4%) 
+leaves                3644/65536      116608/2097152  ( 5.6%) 
+leaffaces             1853/65536        3706/131072   ( 2.8%) 
+leafbrushes           2977/65536        5954/131072   ( 4.5%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges            10939/512000      43756/2048000  ( 2.1%) 
+edges                 7051/256000      28204/1024000  ( 2.8%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            669/32768        6690/327680   ( 2.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices         11331/65536       22662/131072   (17.3%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1325172/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]           0/16777216 ( 0.0%) 
+entdata               [variable]        2236/4194304  ( 0.1%) 
+LDR ambient table     3644/65536       14576/262144   ( 5.6%) 
+HDR ambient table     3644/65536       14576/262144   ( 5.6%) 
+LDR leaf ambient      2552/65536       71456/1835008  ( 3.9%) 
+HDR leaf ambient      3644/65536      102032/1835008  ( 5.6%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      526038/4194304  (12.5%) 
+physics terrain       [variable]         318/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 4244
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+6 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (-26.24 -136.00 14851.50) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 440 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+NODRAW on terrain surface!
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (526038 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 727 texinfos to 242
+Reduced 43 texdatas to 42 (1443 bytes to 1386)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+1 second elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+No vis information, direct lighting only.
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+Build Patch/Sample Hash Table(s).....Done<0.0031 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (5)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1560/65535       18720/786420   ( 2.4%) 
+brushsides           15599/655350     124792/5242800  ( 2.4%) 
+planes               12436/65536      248720/1310720  (19.0%) 
+vertexes              8734/65536      104808/786432   (13.3%) 
+nodes                 3642/65536      116544/2097152  ( 5.6%) 
+texinfos               242/32768       17424/2359296  ( 0.7%) 
+texdata                 42/8192         1344/262144   ( 0.5%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples         336/0             336/0        ( 0.0%) 
+faces                 1559/65536       87304/3670016  ( 2.4%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              907/65536       50792/3670016  ( 1.4%) 
+leaves                3644/65536      116608/2097152  ( 5.6%) 
+leaffaces             1853/65536        3706/131072   ( 2.8%) 
+leafbrushes           2977/65536        5954/131072   ( 4.5%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges            10939/512000      43756/2048000  ( 2.1%) 
+edges                 7051/256000      28204/1024000  ( 2.8%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            669/32768        6690/327680   ( 2.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices         11331/65536       22662/131072   (17.3%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1325172/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]           0/16777216 ( 0.0%) 
+entdata               [variable]        2236/4194304  ( 0.1%) 
+LDR ambient table     3644/65536       14576/262144   ( 5.6%) 
+HDR ambient table     3644/65536       14576/262144   ( 5.6%) 
+LDR leaf ambient      2552/65536       71456/1835008  ( 3.9%) 
+HDR leaf ambient      3644/65536      102032/1835008  ( 5.6%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      526038/4194304  (12.5%) 
+physics terrain       [variable]         318/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 4244
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+6 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (-26.24 -136.00 14851.50) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 440 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+NODRAW on terrain surface!
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (526038 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 727 texinfos to 242
+Reduced 43 texdatas to 42 (1443 bytes to 1386)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (-26.24 -136.00 14851.50) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 440 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+NODRAW on terrain surface!
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (526038 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 727 texinfos to 242
+Reduced 43 texdatas to 42 (1443 bytes to 1386)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+1 second elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+No vis information, direct lighting only.
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+Build Patch/Sample Hash Table(s).....Done<0.0030 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (4)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1560/65535       18720/786420   ( 2.4%) 
+brushsides           15599/655350     124792/5242800  ( 2.4%) 
+planes               12438/65536      248760/1310720  (19.0%) 
+vertexes              8657/65536      103884/786432   (13.2%) 
+nodes                 3614/65536      115648/2097152  ( 5.5%) 
+texinfos               242/32768       17424/2359296  ( 0.7%) 
+texdata                 42/8192         1344/262144   ( 0.5%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples         336/0             336/0        ( 0.0%) 
+faces                 1546/65536       86576/3670016  ( 2.4%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              907/65536       50792/3670016  ( 1.4%) 
+leaves                3616/65536      115712/2097152  ( 5.5%) 
+leaffaces             1843/65536        3686/131072   ( 2.8%) 
+leafbrushes           2969/65536        5938/131072   ( 4.5%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges            10892/512000      43568/2048000  ( 2.1%) 
+edges                 7018/256000      28072/1024000  ( 2.7%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            661/32768        6610/327680   ( 2.0%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices         11262/65536       22524/131072   (17.2%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1325112/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]           0/16777216 ( 0.0%) 
+entdata               [variable]        2236/4194304  ( 0.1%) 
+LDR ambient table     3616/65536       14464/262144   ( 5.5%) 
+HDR ambient table     3616/65536       14464/262144   ( 5.5%) 
+LDR leaf ambient      2539/65536       71092/1835008  ( 3.9%) 
+HDR leaf ambient      3616/65536      101248/1835008  ( 5.5%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      526038/4194304  (12.5%) 
+physics terrain       [variable]         318/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 4223
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+5 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (-26.24 -136.00 14851.50) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 440 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (539422 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 766 texinfos to 216
+Reduced 42 texdatas to 41 (1422 bytes to 1365)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+1 second elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+No vis information, direct lighting only.
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+Build Patch/Sample Hash Table(s).....Done<0.0029 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (5)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1595/65535       19140/786420   ( 2.4%) 
+brushsides           16071/655350     128568/5242800  ( 2.5%) 
+planes               12966/65536      259320/1310720  (19.8%) 
+vertexes              9026/65536      108312/786432   (13.8%) 
+nodes                 3892/65536      124544/2097152  ( 5.9%) 
+texinfos               216/32768       15552/2359296  ( 0.7%) 
+texdata                 41/8192         1312/262144   ( 0.5%) 
+dispinfos                1/0             176/0        ( 0.0%) 
+disp_verts              81/0            1620/0        ( 0.0%) 
+disp_tris              128/0             256/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples          80/0              80/0        ( 0.0%) 
+faces                 1209/65536       67704/3670016  ( 1.8%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              765/65536       42840/3670016  ( 1.2%) 
+leaves                3894/65536      124608/2097152  ( 5.9%) 
+leaffaces             1441/65536        2882/131072   ( 2.2%) 
+leafbrushes           3158/65536        6316/131072   ( 4.8%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             8652/512000      34608/2048000  ( 1.7%) 
+edges                 5507/256000      22028/1024000  ( 2.2%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            679/32768        6790/327680   ( 2.1%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices         11544/65536       23088/131072   (17.6%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1284520/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]           0/16777216 ( 0.0%) 
+entdata               [variable]        1662/4194304  ( 0.0%) 
+LDR ambient table     3894/65536       15576/262144   ( 5.9%) 
+HDR ambient table     3894/65536       15576/262144   ( 5.9%) 
+LDR leaf ambient      2568/65536       71904/1835008  ( 3.9%) 
+HDR leaf ambient      3894/65536      109032/1835008  ( 5.9%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      539422/4194304  (12.9%) 
+physics terrain       [variable]         265/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3216
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+6 seconds elapsed
+
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+No vis information, direct lighting only.
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+Build Patch/Sample Hash Table(s).....Done<0.0028 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (4)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1595/65535       19140/786420   ( 2.4%) 
+brushsides           16071/655350     128568/5242800  ( 2.5%) 
+planes               12966/65536      259320/1310720  (19.8%) 
+vertexes              9026/65536      108312/786432   (13.8%) 
+nodes                 3892/65536      124544/2097152  ( 5.9%) 
+texinfos               216/32768       15552/2359296  ( 0.7%) 
+texdata                 41/8192         1312/262144   ( 0.5%) 
+dispinfos                1/0             176/0        ( 0.0%) 
+disp_verts              81/0            1620/0        ( 0.0%) 
+disp_tris              128/0             256/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples          80/0              80/0        ( 0.0%) 
+faces                 1209/65536       67704/3670016  ( 1.8%) 
+hdr faces             1209/65536       67704/3670016  ( 1.8%) 
+origfaces              765/65536       42840/3670016  ( 1.2%) 
+leaves                3894/65536      124608/2097152  ( 5.9%) 
+leaffaces             1441/65536        2882/131072   ( 2.2%) 
+leafbrushes           3158/65536        6316/131072   ( 4.8%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             8652/512000      34608/2048000  ( 1.7%) 
+edges                 5507/256000      22028/1024000  ( 2.2%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          2/8192          176/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            679/32768        6790/327680   ( 2.1%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices         11544/65536       23088/131072   (17.6%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1284520/0        ( 0.0%) 
+HDR lightdata         [variable]     1284520/0        ( 0.0%) 
+visdata               [variable]           0/16777216 ( 0.0%) 
+entdata               [variable]        1662/4194304  ( 0.0%) 
+LDR ambient table     3894/65536       15576/262144   ( 5.9%) 
+HDR ambient table     3894/65536       15576/262144   ( 5.9%) 
+LDR leaf ambient      2568/65536       71904/1835008  ( 3.9%) 
+HDR leaf ambient      2568/65536       71904/1835008  ( 3.9%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      539422/4194304  (12.9%) 
+physics terrain       [variable]         265/1048576  ( 0.0%) 
+
+Level flags = 0
+
+Total triangle count: 3216
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+6 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (-26.24 -136.00 14851.50) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 440 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (539422 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 766 texinfos to 216
+Reduced 42 texdatas to 41 (1422 bytes to 1365)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (872.00 -776.00 14225.00) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (568444 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 843 texinfos to 246
+Reduced 46 texdatas to 45 (1578 bytes to 1521)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (872.00 -776.00 14225.00) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (569164 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 843 texinfos to 246
+Reduced 46 texdatas to 45 (1578 bytes to 1521)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (872.00 -776.00 14225.00) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (569164 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 844 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (-26.24 -136.00 14851.50) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (572636 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 847 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (-26.24 -136.00 14851.50) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (572980 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 847 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+**** leaked ****
+Entity info_player_start (-26.24 -136.00 14851.50) leaked!
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 4608.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7680.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 4096.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (6656.0 5120.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 13960.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (7168.0 3584.0 16376.0)
+Leaf 0 contents: CONTENTS_SOLID 
+Leaf 1 contents: 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+
+FindPortalSide: Couldn't find a good match for which brush to assign to a portal near (8192.0 3584.0 14744.0)
+Leaf 0 contents: 
+Leaf 1 contents: CONTENTS_SOLID 
+viscontents (node 0 contents ^ node 1 contents): CONTENTS_SOLID 
+This means that none of the brushes in leaf 0 or 1 that touches the portal has CONTENTS_SOLID 
+Check for a huge brush enclosing the coordinates above that has contents CONTENTS_SOLID 
+Candidate brush IDs: 
+
+*** Suppressing further FindPortalSide errors.... ***
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574292 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 847 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+LoadPortals: couldn't read d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 224 visible clusters (0.33%)
+Total clusters visible: 67161
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (1)
+transfers 1429738, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0039 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (1)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7181/65536       86172/786432   (11.0%) 
+nodes                 2613/65536       83616/2097152  ( 4.0%) 
+texinfos               251/32768       18072/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1369/65536       76664/3670016  ( 2.1%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              866/65536       48496/3670016  ( 1.3%) 
+leaves                2615/65536       83680/2097152  ( 4.0%) 
+leaffaces             1625/65536        3250/131072   ( 2.5%) 
+leafbrushes           3674/65536        7348/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             9809/512000      39236/2048000  ( 1.9%) 
+edges                 6293/256000      25172/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            573/32768        5730/327680   ( 1.7%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9723/65536       19446/131072   (14.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1484612/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1566/4194304  ( 0.0%) 
+LDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+HDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+LDR leaf ambient      1086/65536       30408/1835008  ( 1.7%) 
+HDR leaf ambient      2615/65536       73220/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3657
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+3 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 225 visible clusters (0.34%)
+Total clusters visible: 67162
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (1)
+transfers 1429738, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0036 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7181/65536       86172/786432   (11.0%) 
+nodes                 2613/65536       83616/2097152  ( 4.0%) 
+texinfos               251/32768       18072/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1369/65536       76664/3670016  ( 2.1%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              866/65536       48496/3670016  ( 1.3%) 
+leaves                2615/65536       83680/2097152  ( 4.0%) 
+leaffaces             1625/65536        3250/131072   ( 2.5%) 
+leafbrushes           3674/65536        7348/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             9809/512000      39236/2048000  ( 1.9%) 
+edges                 6293/256000      25172/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            573/32768        5730/327680   ( 1.7%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9723/65536       19446/131072   (14.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1484612/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1566/4194304  ( 0.0%) 
+LDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+HDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+LDR leaf ambient      1086/65536       30408/1835008  ( 1.7%) 
+HDR leaf ambient      2615/65536       73220/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3657
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+3 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 224 visible clusters (0.33%)
+Total clusters visible: 67161
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (1)
+transfers 1429738, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0036 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7181/65536       86172/786432   (11.0%) 
+nodes                 2613/65536       83616/2097152  ( 4.0%) 
+texinfos               251/32768       18072/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1369/65536       76664/3670016  ( 2.1%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              866/65536       48496/3670016  ( 1.3%) 
+leaves                2615/65536       83680/2097152  ( 4.0%) 
+leaffaces             1625/65536        3250/131072   ( 2.5%) 
+leafbrushes           3674/65536        7348/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             9809/512000      39236/2048000  ( 1.9%) 
+edges                 6293/256000      25172/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            573/32768        5730/327680   ( 1.7%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9723/65536       19446/131072   (14.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1484612/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1566/4194304  ( 0.0%) 
+LDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+HDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+LDR leaf ambient      1086/65536       30408/1835008  ( 1.7%) 
+HDR leaf ambient      2615/65536       73220/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3657
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 225 visible clusters (0.34%)
+Total clusters visible: 67162
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (2)
+transfers 1429738, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0043 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7181/65536       86172/786432   (11.0%) 
+nodes                 2613/65536       83616/2097152  ( 4.0%) 
+texinfos               251/32768       18072/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1369/65536       76664/3670016  ( 2.1%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              866/65536       48496/3670016  ( 1.3%) 
+leaves                2615/65536       83680/2097152  ( 4.0%) 
+leaffaces             1625/65536        3250/131072   ( 2.5%) 
+leafbrushes           3674/65536        7348/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             9809/512000      39236/2048000  ( 1.9%) 
+edges                 6293/256000      25172/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            573/32768        5730/327680   ( 1.7%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9723/65536       19446/131072   (14.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1484612/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1566/4194304  ( 0.0%) 
+LDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+HDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+LDR leaf ambient      1086/65536       30408/1835008  ( 1.7%) 
+HDR leaf ambient      2615/65536       73220/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3657
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 224 visible clusters (0.33%)
+Total clusters visible: 67161
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (1)
+transfers 1429738, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0036 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (1)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7181/65536       86172/786432   (11.0%) 
+nodes                 2613/65536       83616/2097152  ( 4.0%) 
+texinfos               251/32768       18072/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1369/65536       76664/3670016  ( 2.1%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              866/65536       48496/3670016  ( 1.3%) 
+leaves                2615/65536       83680/2097152  ( 4.0%) 
+leaffaces             1625/65536        3250/131072   ( 2.5%) 
+leafbrushes           3674/65536        7348/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             9809/512000      39236/2048000  ( 1.9%) 
+edges                 6293/256000      25172/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            573/32768        5730/327680   ( 1.7%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9723/65536       19446/131072   (14.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1484612/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1566/4194304  ( 0.0%) 
+LDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+HDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+LDR leaf ambient      1086/65536       30408/1835008  ( 1.7%) 
+HDR leaf ambient      2615/65536       73220/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3657
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+3 seconds elapsed
+
