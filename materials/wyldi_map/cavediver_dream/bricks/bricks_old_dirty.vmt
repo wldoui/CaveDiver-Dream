@@ -1,7 +1,7 @@
 LightmappedGeneric
 {
-	$basetexture "wyldi_map/cavediver_dream/bricks_old_mossy"
-	$bumpmap "wyldi_map/cavediver_dream/bricks_old_n"
+	$basetexture "wyldi_map/cavediver_dream/bricks/bricks_old_dirty"
+	$bumpmap "wyldi_map/cavediver_dream/bricks/bricks_old_n"
 	$surfaceprop "brick"
 	
 	$detail "wyldi_map/cavediver_dream/noise"

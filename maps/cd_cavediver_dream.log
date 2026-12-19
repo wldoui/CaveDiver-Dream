@@ -12605,3 +12605,1091 @@ Total triangle count: 3657
 Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
 3 seconds elapsed
 
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 225 visible clusters (0.34%)
+Total clusters visible: 67162
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (2)
+transfers 1429738, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0075 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7181/65536       86172/786432   (11.0%) 
+nodes                 2613/65536       83616/2097152  ( 4.0%) 
+texinfos               251/32768       18072/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1369/65536       76664/3670016  ( 2.1%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              866/65536       48496/3670016  ( 1.3%) 
+leaves                2615/65536       83680/2097152  ( 4.0%) 
+leaffaces             1625/65536        3250/131072   ( 2.5%) 
+leafbrushes           3674/65536        7348/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             9809/512000      39236/2048000  ( 1.9%) 
+edges                 6293/256000      25172/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            573/32768        5730/327680   ( 1.7%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9723/65536       19446/131072   (14.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1484612/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1566/4194304  ( 0.0%) 
+LDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+HDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+LDR leaf ambient      1086/65536       30408/1835008  ( 1.7%) 
+HDR leaf ambient      2615/65536       73220/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3657
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 225 visible clusters (0.34%)
+Total clusters visible: 67162
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (2)
+transfers 1429738, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0041 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7181/65536       86172/786432   (11.0%) 
+nodes                 2613/65536       83616/2097152  ( 4.0%) 
+texinfos               251/32768       18072/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1369/65536       76664/3670016  ( 2.1%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              866/65536       48496/3670016  ( 1.3%) 
+leaves                2615/65536       83680/2097152  ( 4.0%) 
+leaffaces             1625/65536        3250/131072   ( 2.5%) 
+leafbrushes           3674/65536        7348/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             9809/512000      39236/2048000  ( 1.9%) 
+edges                 6293/256000      25172/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            573/32768        5730/327680   ( 1.7%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9723/65536       19446/131072   (14.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1484612/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1566/4194304  ( 0.0%) 
+LDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+HDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+LDR leaf ambient      1086/65536       30408/1835008  ( 1.7%) 
+HDR leaf ambient      2615/65536       73220/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3657
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 225 visible clusters (0.34%)
+Total clusters visible: 67162
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (2)
+transfers 1429738, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0039 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7181/65536       86172/786432   (11.0%) 
+nodes                 2613/65536       83616/2097152  ( 4.0%) 
+texinfos               251/32768       18072/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1369/65536       76664/3670016  ( 2.1%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              866/65536       48496/3670016  ( 1.3%) 
+leaves                2615/65536       83680/2097152  ( 4.0%) 
+leaffaces             1625/65536        3250/131072   ( 2.5%) 
+leafbrushes           3674/65536        7348/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             9809/512000      39236/2048000  ( 1.9%) 
+edges                 6293/256000      25172/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            573/32768        5730/327680   ( 1.7%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9723/65536       19446/131072   (14.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1484612/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1566/4194304  ( 0.0%) 
+LDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+HDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+LDR leaf ambient      1086/65536       30408/1835008  ( 1.7%) 
+HDR leaf ambient      2615/65536       73220/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3657
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 251
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 225 visible clusters (0.34%)
+Total clusters visible: 67162
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (1)
+transfers 1429738, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0037 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7181/65536       86172/786432   (11.0%) 
+nodes                 2613/65536       83616/2097152  ( 4.0%) 
+texinfos               251/32768       18072/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1369/65536       76664/3670016  ( 2.1%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              866/65536       48496/3670016  ( 1.3%) 
+leaves                2615/65536       83680/2097152  ( 4.0%) 
+leaffaces             1625/65536        3250/131072   ( 2.5%) 
+leafbrushes           3674/65536        7348/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges             9809/512000      39236/2048000  ( 1.9%) 
+edges                 6293/256000      25172/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            573/32768        5730/327680   ( 1.7%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9723/65536       19446/131072   (14.8%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     1484612/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1566/4194304  ( 0.0%) 
+LDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+HDR ambient table     2615/65536       10460/262144   ( 4.0%) 
+LDR leaf ambient      1086/65536       30408/1835008  ( 1.7%) 
+HDR leaf ambient      2615/65536       73220/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3657
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 252
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 934 portalclusters
+1905 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 225 visible clusters (0.34%)
+Total clusters visible: 67162
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 141
+visdatasize:74535  compressed from 224160
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (0)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (2)
+transfers 1460086, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0051 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7261/65536       87132/786432   (11.1%) 
+nodes                 2616/65536       83712/2097152  ( 4.0%) 
+texinfos               252/32768       18144/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1444/65536       80864/3670016  ( 2.2%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              876/65536       49056/3670016  ( 1.3%) 
+leaves                2618/65536       83776/2097152  ( 4.0%) 
+leaffaces             1703/65536        3406/131072   ( 2.6%) 
+leafbrushes           3677/65536        7354/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges            10217/512000      40868/2048000  ( 2.0%) 
+edges                 6527/256000      26108/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            579/32768        5790/327680   ( 1.8%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9822/65536       19644/131072   (15.0%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     2102208/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       74535/16777216 ( 0.4%) 
+entdata               [variable]        1560/4194304  ( 0.0%) 
+LDR ambient table     2618/65536       10472/262144   ( 4.0%) 
+HDR ambient table     2618/65536       10472/262144   ( 4.0%) 
+LDR leaf ambient      5566/65536      155848/1835008  ( 8.5%) 
+HDR leaf ambient      2618/65536       73304/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3875
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 252
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 933 portalclusters
+1902 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 226 visible clusters (0.34%)
+Total clusters visible: 66910
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 140
+visdatasize:73729  compressed from 223920
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (1)
+transfers 1460078, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0074 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7257/65536       87084/786432   (11.1%) 
+nodes                 2614/65536       83648/2097152  ( 4.0%) 
+texinfos               252/32768       18144/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1444/65536       80864/3670016  ( 2.2%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              876/65536       49056/3670016  ( 1.3%) 
+leaves                2616/65536       83712/2097152  ( 4.0%) 
+leaffaces             1702/65536        3404/131072   ( 2.6%) 
+leafbrushes           3676/65536        7352/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges            10209/512000      40836/2048000  ( 2.0%) 
+edges                 6523/256000      26092/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            579/32768        5790/327680   ( 1.8%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9822/65536       19644/131072   (15.0%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     2102208/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       73729/16777216 ( 0.4%) 
+entdata               [variable]         951/4194304  ( 0.0%) 
+LDR ambient table     2616/65536       10464/262144   ( 4.0%) 
+HDR ambient table     2616/65536       10464/262144   ( 4.0%) 
+LDR leaf ambient      5550/65536      155400/1835008  ( 8.5%) 
+HDR leaf ambient      2616/65536       73248/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3867
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 252
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 933 portalclusters
+1902 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 224 visible clusters (0.33%)
+Total clusters visible: 66908
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 140
+visdatasize:73729  compressed from 223920
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (1)
+transfers 1460078, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0052 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (2)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7257/65536       87084/786432   (11.1%) 
+nodes                 2614/65536       83648/2097152  ( 4.0%) 
+texinfos               252/32768       18144/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1444/65536       80864/3670016  ( 2.2%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              876/65536       49056/3670016  ( 1.3%) 
+leaves                2616/65536       83712/2097152  ( 4.0%) 
+leaffaces             1702/65536        3404/131072   ( 2.6%) 
+leafbrushes           3676/65536        7352/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges            10209/512000      40836/2048000  ( 2.0%) 
+edges                 6523/256000      26092/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            579/32768        5790/327680   ( 1.8%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9822/65536       19644/131072   (15.0%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     2102208/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       73729/16777216 ( 0.4%) 
+entdata               [variable]         951/4194304  ( 0.0%) 
+LDR ambient table     2616/65536       10464/262144   ( 4.0%) 
+HDR ambient table     2616/65536       10464/262144   ( 4.0%) 
+LDR leaf ambient      5550/65536      155400/1835008  ( 8.5%) 
+HDR leaf ambient      2616/65536       73248/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3867
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+
+
+
+
+materialPath: D:\Programs\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.vmf
+Can't find surfaceprop panel for material METAL/PRODVENTA, using default
+fixing up env_cubemap materials on brush sides...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 442 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/cavediver_dream*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (574900 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...Material WYLDI_MAP/CAVEDIVER_DREAM/MIX/DIRT-MUD uses unknown detail object type plum!
+10
+Compacting texture/material tables...
+Reduced 848 texinfos to 252
+Reduced 47 texdatas to 46 (1594 bytes to 1537)
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+12 threads
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+reading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.prt
+ 933 portalclusters
+1901 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (0)
+Optimized: 225 visible clusters (0.34%)
+Total clusters visible: 66905
+Average clusters visible: 71
+Building PAS...
+Average clusters audible: 140
+visdatasize:73724  compressed from 223920
+writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+0 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (1)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (1)
+transfers 1460078, max 404
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0059 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (0)
+FinalLightFace Done
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                   1/4096           48/196608   ( 0.0%) 
+brushes               1702/65535       20424/786420   ( 2.6%) 
+brushsides           16766/655350     134128/5242800  ( 2.6%) 
+planes               13218/65536      264360/1310720  (20.2%) 
+vertexes              7257/65536       87084/786432   (11.1%) 
+nodes                 2615/65536       83680/2097152  ( 4.0%) 
+texinfos               252/32768       18144/2359296  ( 0.8%) 
+texdata                 46/8192         1472/262144   ( 0.6%) 
+dispinfos                2/0             352/0        ( 0.0%) 
+disp_verts             162/0            3240/0        ( 0.0%) 
+disp_tris              256/0             512/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples        2656/0            2656/0        ( 0.0%) 
+faces                 1444/65536       80864/3670016  ( 2.2%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces              876/65536       49056/3670016  ( 1.3%) 
+leaves                2617/65536       83744/2097152  ( 4.0%) 
+leaffaces             1701/65536        3402/131072   ( 2.6%) 
+leafbrushes           3676/65536        7352/131072   ( 5.6%) 
+areas                    2/1024           16/8192     ( 0.2%) 
+surfedges            10209/512000      40836/2048000  ( 2.0%) 
+edges                 6523/256000      26092/1024000  ( 2.5%) 
+LDR worldlights          2/8192          176/720896   ( 0.0%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            0/32768           0/393216   ( 0.0%) 
+waterstrips            579/32768        5790/327680   ( 1.8%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          9822/65536       19644/131072   (15.0%) 
+cubemapsamples           0/1024            0/16384    ( 0.0%) 
+overlays                18/8192         6336/2883584  ( 0.2%) 
+LDR lightdata         [variable]     2102208/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]       73724/16777216 ( 0.4%) 
+entdata               [variable]         951/4194304  ( 0.0%) 
+LDR ambient table     2617/65536       10468/262144   ( 4.0%) 
+HDR ambient table     2617/65536       10468/262144   ( 4.0%) 
+LDR leaf ambient      5549/65536      155372/1835008  ( 8.5%) 
+HDR leaf ambient      2617/65536       73276/1835008  ( 4.0%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]          12/0        ( 0.0%) 
+static props          [variable]          12/0        ( 0.0%) 
+static prop count        0/16384           0/0        ( 0.0%) 
+pakfile               [variable]      198024/0        ( 0.0%) 
+physics               [variable]      574900/4194304  (13.7%) 
+physics terrain       [variable]         696/1048576  ( 0.1%) 
+
+Level flags = 0
+
+Total triangle count: 3867
+Writing d:\programs\steam\steamapps\common\garrysmod\garrysmod\addons\cavediver-dream\maps\cd_cavediver_dream.bsp
+4 seconds elapsed
+

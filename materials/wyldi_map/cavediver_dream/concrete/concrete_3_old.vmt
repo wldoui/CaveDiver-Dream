@@ -1,0 +1,10 @@
+LightmappedGeneric
+{
+	$basetexture "wyldi_map/cavediver_dream/concrete/concrete_3_old"
+	$bumpmap "wyldi_map/cavediver_dream/concrete/concrete_3_old_n"
+	$surfaceprop "concrete"
+	
+	$detail "wyldi_map/cavediver_dream/noise"
+	$detailscale "0.2"
+	$detailblendfactor "0.5"
+}
