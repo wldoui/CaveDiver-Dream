@@ -1,7 +1,7 @@
 WorldVertexTransition
 {
     $basetexture  "wyldi_map/cavediver_dream/blend/stone_01"
-    $basetexture2 "wyldi_map/cavediver_dream/blend/concretefloor010b"
+    $basetexture2 "concrete/concretefloor010b"
 	$bumpmap	  "wyldi_map/cavediver_dream/blend/stone_01_n"
     $surfaceprop  "concrete"
 	

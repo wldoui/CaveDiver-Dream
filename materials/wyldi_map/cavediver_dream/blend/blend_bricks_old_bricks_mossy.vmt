@@ -1,0 +1,11 @@
+WorldVertexTransition
+{
+    $basetexture  "wyldi_map/cavediver_dream/bricks/bricks_old"
+    $basetexture2 "wyldi_map/cavediver_dream/bricks/bricks_old_mossy"
+	$bumpmap	  "wyldi_map/cavediver_dream/bricks/bricks_old_n"
+    $surfaceprop  "bricks"
+	
+	$detail "wyldi_map/cavediver_dream/noise"
+	$detailscale "0.2"
+	$detailblendfactor "0.5"
+}
